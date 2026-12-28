@@ -49,3 +49,6 @@
 - يظهر اسم كتيبة الموت بجيش المسلمين تحت اسم عكرمة، مع تمييز الألبسة البيضاء بلمسات خضراء.
 - ثبتت مؤثرات النيران المضافة على نقاط من سطح الأرض، وتخمد تاركة رمادًا. يتتبع الغبار حركة الخيل والكاميرا.
 - حوفظ على المسار الصوتي من التحديث السابق دون إعادة ترميز، والدقة 1080 × 1920.
+
+### Latest revision (1080 × 1920, 30 fps)
+Restored original white unit uniforms; kept Ikrimah’s name with the tracked unit marker, repeated the supplied chant twice, and fixed Abu Ubaydah’s golden halo size through camera zoom. Preserved ground-anchored fire, ash and dust.
