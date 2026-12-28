@@ -31,7 +31,7 @@
 
 ### النسخة المعدّلة
 
-[مشاهدة الفيلم المعدّل بصيغة MP4](https://raw.githubusercontent.com/mostafamos/Battle/main/Yarmouk-636-revised.mp4) · 720 × 1280 · 30 إطارًا في الثانية · ٢:١٩٫٦ (نسخة مضغوطة للعرض على GitHub)
+[مشاهدة الفيلم المعدّل بصيغة MP4](https://raw.githubusercontent.com/mostafamos/Battle/main/Yarmouk-636-revised.mp4) · 1080 × 1920 · 30 إطارًا في الثانية · ٢:١٩٫٦
 
 - أضيف مساران متحركان على الخريطة (الأبيض للمسلمين والأحمر للروم)، يلتقيان عند اليرموك ويختفيان قبل التكبير. المساران تلخيص جغرافي لحملات ٦٣٤–٦٣٦م، وليسا تحديدًا لكل تحرك في يوم المعركة. انظر [دراسة والتر كيغي](https://doi.org/10.1017/CBO9780511470615.007) و[روبرت شيك](https://www.cambridge.org/core/books/abs/christian-communities-of-palestine-from-byzantine-to-islamic-rule/islamic-conquest-the-mid630s-to-640/75A757E519D6EF48BD198F3BDBAFADC3).
 - عُدّلت عناوين القادة والتعليقات، وأضيفت تأثيرات بصرية للسهام والالتحام ومشهد عكرمة، مع تكرار مقتطف من تهليل النصر الموجود في النسخة المنشورة.
