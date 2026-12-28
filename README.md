@@ -52,3 +52,6 @@
 
 ### Latest revision (1080 × 1920, 30 fps)
 Restored original white unit uniforms; kept Ikrimah’s name with the tracked unit marker, repeated the supplied chant twice, and fixed Abu Ubaydah’s golden halo size through camera zoom. Preserved ground-anchored fire, ash and dust.
+
+### Revision 8 (1080 × 1920, 30 fps)
+Restored and enlarged Abu Ubaydah’s complete name and رضي الله عنه inscription, preserving the golden halo throughout the central advance and sword-clash scene until the transition to the right flank. The approved Ikrimah sequence and soundtrack are unchanged.
