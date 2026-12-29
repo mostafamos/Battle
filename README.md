@@ -2,6 +2,8 @@
 
 ## معركة اليرموك | ١٥ هـ · ٦٣٦ م
 
+[مشاهدة فيلم اليرموك بالتعليق الصوتي العربي](https://github.com/mostafamos/Battle/releases/download/yarmouk-arabic-vo-v1/Yarmouk-636-Arabic-VO.mp4)
+
 [مشاهدة الفيلم كاملًا بصيغة MP4](https://raw.githubusercontent.com/mostafamos/Battle/main/Yarmouk-636.mp4)
 
 فيلم رسوم متحركة عن معركة اليرموك في أغسطس ٦٣٦ م، من موقع السهل على الخريطة إلى نتيجة المعركة وأثرها في بلاد الشام.
