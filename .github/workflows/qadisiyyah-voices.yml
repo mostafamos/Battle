@@ -1,0 +1,36 @@
+name: Publish Qadisiyyah voice edit
+on:
+  push:
+    branches: [qadisiyyah-voices-636]
+    paths: ['.github/workflows/qadisiyyah-voices.yml']
+permissions:
+  contents: write
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    timeout-minutes: 12
+    steps:
+      - uses: actions/checkout@v6
+        with:
+          fetch-depth: 1
+          sparse-checkout: /.qadisiyyah-voices/
+          sparse-checkout-cone-mode: false
+          persist-credentials: false
+      - name: Assemble and verify the voice edit
+        working-directory: .qadisiyyah-voices
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -euo pipefail
+          gh release download qadisiyyah-636-final --repo mostafamos/Battle --pattern Qadisiyyah-636-Final.mp4
+          echo "0c591f68dcb88d9f23d84c0b52118709adc5189fa12a56fbd69d54c508cef814  Qadisiyyah-636-Final.mp4" | sha256sum -c -
+          cat part-* > soundtrack.patch
+          python3 assemble.py
+          sha256sum -c sha256
+      - name: Publish the verified video
+        working-directory: .qadisiyyah-voices
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -euo pipefail
+          gh release create qadisiyyah-636-voices Qadisiyyah-636-Voices.mp4 --repo mostafamos/Battle --target bbf2881db776a709ee01e17fd7dce62e1de0b09a --title 'القادسية | الفيلم الكامل بتحديث مشهد سعد وأصوات الميدان' --notes-file description.md
