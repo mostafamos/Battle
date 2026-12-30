@@ -1,0 +1,36 @@
+name: Publish Qadisiyyah final cut
+on:
+  push:
+    branches: [qadisiyyah-final-636]
+    paths: ['.github/workflows/qadisiyyah-final.yml']
+permissions:
+  contents: write
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    timeout-minutes: 12
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 1
+          sparse-checkout: /.qadisiyyah-final/
+          sparse-checkout-cone-mode: false
+          persist-credentials: false
+      - name: Assemble and verify the final cut
+        working-directory: .qadisiyyah-final
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -euo pipefail
+          gh release download qadisiyyah-636-flight --repo mostafamos/Battle --pattern Qadisiyyah-636-Flight.mp4
+          echo "f9423c3de026ff8c3e8b49b8b4fff85e3189901c2ca1d98f35fd539875592544  Qadisiyyah-636-Flight.mp4" | sha256sum -c -
+          cat part-* > soundtrack.patch
+          python3 assemble.py
+          sha256sum -c sha256
+      - name: Publish the verified video
+        working-directory: .qadisiyyah-final
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -euo pipefail
+          gh release create qadisiyyah-636-final Qadisiyyah-636-Final.mp4 --repo mostafamos/Battle --target 3e7cf3a645a6571b8e038f0dc0e0fcd089635717 --title 'القادسية | الفيلم الكامل بالمبارزة المتصلة واقتحام أبي محجن' --notes-file description.md
