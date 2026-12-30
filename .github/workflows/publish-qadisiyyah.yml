@@ -1,0 +1,33 @@
+name: Publish the Qadisiyyah film
+on:
+  push:
+    branches: [qadisiyyah-release-636]
+    paths: ['.github/workflows/publish-qadisiyyah.yml']
+permissions:
+  contents: write
+jobs:
+  release:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: ${{ github.sha }}
+          fetch-depth: 1
+          filter: blob:none
+          sparse-checkout: .qadisiyyah-publish
+          persist-credentials: false
+      - name: Check the film and upload one verified MP4
+        shell: bash
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -euo pipefail
+          cd .qadisiyyah-publish
+          film=Qadisiyyah-636-Arabic.mp4
+          tag=qadisiyyah-636-arabic
+          cat part-* > "$film"
+          test "$(stat -c %s "$film")" = 357685994
+          echo "513acfcf2e4ae63c4acae0944bc0318b71c94d0d1be1354cc293051e19dcc330  $film" | sha256sum -c -
+          gh release create "$tag" "$film" --repo mostafamos/Battle --target bdaef26ea9782b1131c5e4e507f925eb0c6eac96 --title 'القادسية | الفيلم الكامل بالتعليق الصوتي العربي' --notes-file description.md
+          test "$(gh release view "$tag" --repo mostafamos/Battle --json assets --jq '.assets[0].size')" = 357685994
