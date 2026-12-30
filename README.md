@@ -2,7 +2,9 @@
 
 ## معركة القادسية
 
-[مشاهدة فيلم القادسية كاملًا بالتعليق الصوتي العربي](https://github.com/mostafamos/Battle/releases/download/qadisiyyah-636-arabic/Qadisiyyah-636-Arabic.mp4)
+[مشاهدة فيلم القادسية كاملًا بالتعليق العربي وحوار الميدان](https://github.com/mostafamos/Battle/releases/download/qadisiyyah-636-dialogue/Qadisiyyah-636-Dialogue.mp4)
+
+[نسخة التعليق العربي دون حوار الميدان](https://github.com/mostafamos/Battle/releases/download/qadisiyyah-636-arabic/Qadisiyyah-636-Arabic.mp4)
 
 من حصن قُديس إلى الطريق نحو المدائن، نتابع أيام القادسية الأربعة من خلال حركة الفرسان والفيلة والرايات على خريطة الميدان.
 
