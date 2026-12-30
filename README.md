@@ -2,7 +2,9 @@
 
 ## معركة القادسية
 
-[مشاهدة فيلم القادسية كاملًا بالتعليق العربي وحوار الميدان](https://github.com/mostafamos/Battle/releases/download/qadisiyyah-636-dialogue/Qadisiyyah-636-Dialogue.mp4)
+[مشاهدة فيلم القادسية كاملًا بحوار الميدان وتحديث مشهد الفيلة](https://github.com/mostafamos/Battle/releases/download/qadisiyyah-636-flight/Qadisiyyah-636-Flight.mp4)
+
+[نسخة حوار الميدان السابقة](https://github.com/mostafamos/Battle/releases/download/qadisiyyah-636-dialogue/Qadisiyyah-636-Dialogue.mp4)
 
 [نسخة التعليق العربي دون حوار الميدان](https://github.com/mostafamos/Battle/releases/download/qadisiyyah-636-arabic/Qadisiyyah-636-Arabic.mp4)
 
