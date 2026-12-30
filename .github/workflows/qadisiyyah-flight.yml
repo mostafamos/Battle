@@ -1,0 +1,35 @@
+name: Publish Qadisiyyah with the new elephant retreat cue
+on:
+  push:
+    branches: [qadisiyyah-flight-636]
+    paths: ['.github/workflows/qadisiyyah-flight.yml']
+permissions:
+  contents: write
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    timeout-minutes: 12
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 1
+          sparse-checkout: /.qadisiyyah-flight/
+          sparse-checkout-cone-mode: false
+          persist-credentials: false
+      - name: Reuse the approved video track and check the new film
+        working-directory: .qadisiyyah-flight
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -euo pipefail
+          gh release download qadisiyyah-636-dialogue --repo mostafamos/Battle --pattern Qadisiyyah-636-Dialogue.mp4
+          echo "9832a5adf99112d6c18085c20dfdbe265604f847c4f60f44876ee55750a1da99  Qadisiyyah-636-Dialogue.mp4" | sha256sum -c -
+          python3 assemble.py
+          sha256sum -c sha256
+      - name: Publish the verified video
+        working-directory: .qadisiyyah-flight
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -euo pipefail
+          gh release create qadisiyyah-636-flight Qadisiyyah-636-Flight.mp4 --repo mostafamos/Battle --target d659f013f8b3566cde0405a1d2128c18c1da1806 --title 'القادسية | الفيلم الكامل بحوار الميدان وتحديث مشهد الفيلة' --notes-file description.md
