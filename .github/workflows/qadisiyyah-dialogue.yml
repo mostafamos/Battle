@@ -1,0 +1,35 @@
+name: Publish Qadisiyyah with battlefield dialogue
+on:
+  push:
+    branches: [qadisiyyah-dialogue-636]
+    paths: ['.github/workflows/qadisiyyah-dialogue.yml']
+permissions:
+  contents: write
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    timeout-minutes: 12
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 1
+          sparse-checkout: /.qadisiyyah-dialogue/
+          sparse-checkout-cone-mode: false
+          persist-credentials: false
+      - name: Reuse the approved video track and check the new film
+        working-directory: .qadisiyyah-dialogue
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -euo pipefail
+          gh release download qadisiyyah-636-arabic --repo mostafamos/Battle --pattern Qadisiyyah-636-Arabic.mp4
+          echo "513acfcf2e4ae63c4acae0944bc0318b71c94d0d1be1354cc293051e19dcc330  Qadisiyyah-636-Arabic.mp4" | sha256sum -c -
+          python3 assemble.py
+          sha256sum -c sha256
+      - name: Publish the verified video
+        working-directory: .qadisiyyah-dialogue
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -euo pipefail
+          gh release create qadisiyyah-636-dialogue Qadisiyyah-636-Dialogue.mp4 --repo mostafamos/Battle --target e5e7cd748da95aa38a287a7970d5501ab90b6e59 --title 'القادسية | الفيلم الكامل بحوار الميدان' --notes-file description.md
