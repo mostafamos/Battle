@@ -2,6 +2,8 @@
 
 ## معركة القادسية
 
+[القادسية كاملة ليوتيوب Shorts | ٢:٥٩](https://github.com/mostafamos/Battle/releases/download/qadisiyyah-636-shorts/Qadisiyyah-636-Shorts.mp4)
+
 [مشاهدة فيلم القادسية كاملًا بتحديث مشهد سعد وأصوات الميدان](https://github.com/mostafamos/Battle/releases/download/qadisiyyah-636-voices/Qadisiyyah-636-Voices.mp4)
 
 [مشاهدة فيلم القادسية كاملًا بالمبارزة المتصلة واقتحام أبي محجن](https://github.com/mostafamos/Battle/releases/download/qadisiyyah-636-final/Qadisiyyah-636-Final.mp4)
