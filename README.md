@@ -2,6 +2,8 @@
 
 ## معركة القادسية
 
+[مشاهدة فيلم القادسية كاملًا بالمبارزة المتصلة واقتحام أبي محجن](https://github.com/mostafamos/Battle/releases/download/qadisiyyah-636-final/Qadisiyyah-636-Final.mp4)
+
 [مشاهدة فيلم القادسية كاملًا بحوار الميدان وتحديث مشهد الفيلة](https://github.com/mostafamos/Battle/releases/download/qadisiyyah-636-flight/Qadisiyyah-636-Flight.mp4)
 
 [نسخة حوار الميدان السابقة](https://github.com/mostafamos/Battle/releases/download/qadisiyyah-636-dialogue/Qadisiyyah-636-Dialogue.mp4)
